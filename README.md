@@ -1,7 +1,7 @@
 # 👨‍💻 Ryan Balisi
-### Senior Full-Stack Developer | Next.js, React, TypeScript, Laravel, PHP | Web, Mobile & SaaS Builder
+### Senior Full-Stack Engineer | Next.js, TypeScript, React Native | Business Systems & SaaS
 
-Hi there! I'm a full-stack developer with 10+ years of experience building websites, web apps and e-commerce stores. I started out with WordPress, PHP and Laravel, and these days I mostly build full-stack TypeScript products: Next.js apps on serverless Postgres, deployed on AWS, plus cross-platform mobile apps with Expo / React Native. Let's build something amazing together!
+Hi there! I'm a full-stack engineer with 10+ years of experience building websites, web apps and e-commerce stores. I started out with WordPress, PHP and Laravel, and these days I mostly build full-stack TypeScript products: Next.js apps on serverless Postgres, deployed on AWS, plus cross-platform mobile apps with Expo / React Native. Let's build something amazing together!
 
 ---
 
